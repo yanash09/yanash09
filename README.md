@@ -80,6 +80,7 @@
 <ul>
   <li><a href="https://github.com/yanash09/web">Веб-тестирование</a> – тест-кейсы и баг-репорты для веба</li>
   <li><a href="https://github.com/yanash09/test_design">Тест-дизайн</a> – примеры использования техник тест-дизайна</li>
+  <li><a href="https://github.com/yanash09/api">API</a> – создание коллекций REST и SOAP с помощью Postman</li>
   <li><a href="https://github.com/yanash09/mysql">MySQL</a> – работа с БД, selects и joins в DBeaver</li>
   <li><a href="https://github.com/yanash09/mongodb">MongoDB</a> – NoSQL запросы, решение заданий</li>
   <li><a href="https://github.com/yanash09/mobile">Мобильное тестирование</a> – чек-листы, тест-кейсы и баг-репорты для мобилки</li>
