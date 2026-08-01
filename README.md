@@ -73,3 +73,15 @@
 | https://stepik.org/cert/2955546 / Программирование на Python                                                | 06/2025 - 09/2025 |
 | https://stepik.org/cert/3307244 / Тестирование ПО с нуля. Теория + практика. Продвинутый курс с ИИ.         | 04/2026 - 07/2026 |
 
+---
+
+### ✏ Тестовые артефакты:
+
+<ul>
+  <li><a href="https://github.com/yanash09/web">Веб-тестирование</a> – тест-кейсы и баг-репорты для веба</li>
+  <li><a href="https://github.com/yanash09/test_design">Тест-дизайн</a> – примеры использования техник тест-дизайна</li>
+  <li><a href="https://github.com/yanash09/mysql">MySQL</a> – работа с БД, selects и joins в DBeaver</li>
+  <li><a href="https://github.com/yanash09/mongodb">MongoDB</a> – NoSQL запросы, решение заданий</li>
+  <li><a href="https://github.com/yanash09/mobile">Мобильное тестирование</a> – чек-листы, тест-кейсы и баг-репорты для мобилки</li>
+  <li><a href="https://github.com/yanash09/bash">Bash</a> – скрипты, использованные для решения заданий на курсе</li>
+</ul>
